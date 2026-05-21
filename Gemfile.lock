@@ -1,0 +1,33 @@
+PATH
+  remote: .
+  specs:
+    nyth (0.1.0)
+      rack (>= 3.1, < 4)
+      zeitwerk (>= 2.7, < 3)
+
+GEM
+  remote: https://rubygems.org/
+  specs:
+    minitest (5.27.0)
+    rack (3.2.6)
+    rake (13.4.2)
+    zeitwerk (2.8.1)
+
+PLATFORMS
+  arm64-darwin-25
+  ruby
+
+DEPENDENCIES
+  minitest (>= 5.25, < 6)
+  nyth!
+  rake (>= 13, < 15)
+
+CHECKSUMS
+  minitest (5.27.0) sha256=2d3b17f8a36fe7801c1adcffdbc38233b938eb0b4966e97a6739055a45fa77d5
+  nyth (0.1.0)
+  rack (3.2.6) sha256=5ed78e1f73b2e25679bec7d45ee2d4483cc4146eb1be0264fc4d94cb5ef212c2
+  rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
+  zeitwerk (2.8.1) sha256=1c85e0f28954d68cd16e575da37f26846f609b68d80b5942ccfd31030c2449d5
+
+BUNDLED WITH
+  4.0.10
