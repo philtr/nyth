@@ -1,6 +1,6 @@
 # Nyth 🪺
 
-Pronounced **neeth**, like the Welsh word for nest.
+Pronounced **neeth** (Welsh for "nest")
 
 Nyth is a tiny Rack renderer for file-backed ERB pages and partials. No structure, just build it: put files in `app`, put Ruby in `lib`, refresh the page.
 
